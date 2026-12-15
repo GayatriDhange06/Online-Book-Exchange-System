@@ -1,0 +1,2 @@
+# Online-Book-Exchange-System
+The Online Book Exchange System is a web application designed to help students exchange and share books with other students. Students can upload details of their unused books, search for required books, and send exchange requests to other students. The system helps students find affordable study materials and encourages the reuse of books.
